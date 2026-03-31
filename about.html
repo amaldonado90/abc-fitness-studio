@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC Fitness Studio - About Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>ABC Fitness Studio</h1>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="custom.html">Testimonials</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>About ABC Fitness Studio</h2>
+        <p>
+            ABC Fitness Studio is dedicated to promoting health, wellness, and community.
+            We offer yoga, Pilates, and Zumba classes to help members stay active and achieve their fitness goals in a welcoming environment.
+        </p>
+    </section>
+
+    <section>
+        <h2>Hours of Operation</h2>
+        <ul>
+            <li>Monday-Friday: 6 a.m. to 8 p.m.</li>
+            <li>Saturday: 8 a.m. to 6 p.m.</li>
+            <li>Sunday: Closed</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Customer Feedback / Custom Orders</h2>
+
+        <form id="feedbackForm" onsubmit="saveFeedback(event)">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+
+            <label for="message">Message / Custom Order:</label>
+            <textarea id="message" name="message"></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <h3>Subscribe to Our Newsletter</h3>
+    <label for="subscribeEmail">Email address:</label>
+    <input type="email" id="subscribeEmail" placeholder="Enter your email">
+    <button onclick="subscribeUser()">Subscribe</button>
+
+    <p>
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="custom.html">Testimonials</a>
+    </p>
+
+    <p>Follow us on social media: Facebook | Instagram | X</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC Fitness Studio - Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>ABC Fitness Studio</h1>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="custom.html">Testimonials</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>Gallery / Shop Items</h2>
+        <p>Browse our classes and featured fitness products below.</p>
+
+        <button onclick="displayCart()">View Cart</button>
+
+        <div class="card-grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1599447421416-3414500d18a5?auto=format&fit=crop&w=800&q=80" alt="Rolled yoga mat">
+                <h3>Yoga Mat</h3>
+                <p>Comfortable mat for yoga and stretching.</p>
+                <button onclick="addToCart('Yoga Mat')">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=800&q=80" alt="Reusable water bottle">
+                <h3>Water Bottle</h3>
+                <p>Reusable bottle for workouts.</p>
+                <button onclick="addToCart('Water Bottle')">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="Fitness tee shirt">
+                <h3>Tee Shirt</h3>
+                <p>Lightweight fitness apparel.</p>
+                <button onclick="addToCart('Tee Shirt')">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80" alt="People doing yoga in a class">
+                <h3>Yoga Class</h3>
+                <p>Group yoga session focused on flexibility and balance.</p>
+                <button onclick="addToCart('Yoga Class')">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80" alt="Pilates workout session">
+                <h3>Pilates Session</h3>
+                <p>Core-strengthening class designed to improve posture.</p>
+                <button onclick="addToCart('Pilates Session')">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?auto=format&fit=crop&w=800&q=80" alt="Zumba dance fitness class">
+                <h3>Zumba Class</h3>
+                <p>Fun dance workout session for all experience levels.</p>
+                <button onclick="addToCart('Zumba Class')">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="cart-box">
+            <h3>Shopping Cart</h3>
+            <div id="cartContents">
+                <p>Your cart is empty.</p>
+            </div>
+            <button onclick="clearCart()">Clear Cart</button>
+            <button onclick="processOrder()">Process Order</button>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <h3>Subscribe to Our Newsletter</h3>
+    <label for="subscribeEmail">Email address:</label>
+    <input type="email" id="subscribeEmail" placeholder="Enter your email">
+    <button onclick="subscribeUser()">Subscribe</button>
+
+    <p>
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="custom.html">Testimonials</a>
+    </p>
+
+    <p>Follow us on social media: Facebook | Instagram | X</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC Fitness Studio - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>ABC Fitness Studio</h1>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="custom.html">Testimonials</a>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>Balance, Wellness, and Strength</h2>
+        <p>Welcome to ABC Fitness Studio, where we support healthy and active lifestyles through fitness classes, quality products, and a welcoming community.</p>
+        <img
+            class="hero-image"
+            src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1200&q=80"
+            alt="People participating in a fitness class"
+        >
+    </section>
+
+    <section>
+        <h2>Our Classes</h2>
+        <div class="card-grid">
+            <div class="card">
+                <h3>Yoga</h3>
+                <p>Improve flexibility, balance, and mindfulness through guided yoga classes.</p>
+            </div>
+            <div class="card">
+                <h3>Pilates</h3>
+                <p>Build core strength and improve posture with energizing Pilates sessions.</p>
+            </div>
+            <div class="card">
+                <h3>Zumba</h3>
+                <p>Enjoy fun, high-energy workouts through dance-inspired Zumba classes.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Special Promotions</h2>
+        <p><strong>Limited time offer:</strong> Sign up this month to receive a free trial class and discounted membership pricing for new members.</p>
+        <p>Take the first step toward your fitness goals with a welcoming community and flexible class options.</p>
+        <button onclick="window.location.href='about.html'">Sign Up Now</button>
+    </section>
+
+    <section>
+        <h2>Featured Products</h2>
+        <div class="card-grid">
+            <div class="card">
+                <h3>Yoga Mats</h3>
+                <p>Comfortable mats designed for stretching, balance, and support.</p>
+            </div>
+            <div class="card">
+                <h3>Water Bottles</h3>
+                <p>Reusable bottles to help members stay hydrated during every workout.</p>
+            </div>
+            <div class="card">
+                <h3>Fitness Apparel</h3>
+                <p>Lightweight and breathable apparel for active lifestyles.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <h3>Subscribe to Our Newsletter</h3>
+    <label for="subscribeEmail">Email address:</label>
+    <input type="email" id="subscribeEmail" placeholder="Enter your email">
+    <button onclick="subscribeUser()">Subscribe</button>
+
+    <p>
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="custom.html">Testimonials</a>
+    </p>
+
+    <p>Follow us on social media: Facebook | Instagram | X</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
